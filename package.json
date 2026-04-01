@@ -1,0 +1,10 @@
+{
+    "name": "slide-jigsaw",
+    "type": "2d",
+    "version": "4.0.0",
+    "uuid": "93650bd5-0abe-4397-80f6-91a1d3a37385",
+    "creator": {
+        "version": "4.0.0",
+        "dependencies": {}
+    }
+}
